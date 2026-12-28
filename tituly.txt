@@ -1,0 +1,63 @@
+app	auta	Proč má Subaru boxer
+app	auta	Turbo jede na odpad
+app	auta	Diesel nemá svíčky na zapálení
+app	auta	K čemu jsou drážky v pneumatice
+app	auta	ABS nezkracuje brzdnou dráhu vždycky
+app	auta	Na co je v autě diferenciál
+app	it	Hash není šifra
+app	it	Proč 0,1 + 0,2 není 0,3
+app	it	Síla půlení
+app	it	Jazykový model hádá další slovo
+app	it	Smazaný soubor často nezmizí
+app	it	Internet vede po dně moře
+app	it	Dlouhé heslo porazí složité
+app	fyzika	Studenější než vesmír
+app	fyzika	Proč je obloha modrá
+app	fyzika	Kov není studenější než dřevo
+app	fyzika	Led plave a zachraňuje ryby
+app	fyzika	V čem se hřeje mikrovlnka
+app	fyzika	Blesk je teplejší než Slunce
+app	fyzika	Jak daleko je bouřka
+app	vesmir	Den delší než rok
+app	vesmir	Do mezery se vejdou všechny planety
+app	vesmir	Astronauti nejsou bez gravitace
+app	vesmir	Koukáš do minulosti
+app	vesmir	Nejvyšší hora je na Marsu
+app	priroda	Tři srdce a modrá krev
+app	priroda	Banán je bobule, jahoda ne
+app	priroda	Proč kočka dopadne na nohy
+app	priroda	Včely si tančí mapu
+app	priroda	Žraloci jsou starší než stromy
+app	priroda	Listí na podzim nezežloutne
+app	priroda	Kolibřík se každou noc vypíná
+app	sport	Vis na natažených rukou
+app	sport	Magnézium suší, nelepí
+app	sport	Šlachy sílí pomaleji než svaly
+app	sport	Proč maratonci narazí do zdi
+app	sport	Většina běhů má být pomalá
+app	sport	Na kole nejvíc brzdí přední brzda
+app	sport	Měkčí pneumatika jede v terénu rychleji
+app	telo	Bolest svalů není kyselina mléčná
+app	telo	Praskání prstů
+app	telo	Káva energii nedodá
+app	telo	Jazyk nemá mapu chutí
+app	telo	Proč se ti dělá husí kůže
+app	jidlo	Rajčatový džus chutná líp v letadle
+app	jidlo	Chilli nepálí doopravdy
+app	jidlo	Med vydrží roky
+app	jidlo	Proč u cibule brečíš
+app	jidlo	Kůrka steaku
+app	historie	Kleopatra má blíž k nám než k pyramidám
+app	historie	Slovo robot je české
+app	historie	Oxford je starší než Aztécká říše
+app	historie	Kostky cukru jsou z Dačic
+app	historie	Lodní šroub a Čech Ressel
+app	zeme	Everest není nejdál od středu Země
+app	zeme	Rusko má 11 časových pásem
+app	zeme	Největší poušť je ledová
+app	veci	Kapsička v džínách byla na hodinky
+app	veci	Dírka v okně letadla
+app	veci	Proč jsou poklopy kulaté
+app	mysl	Zapomínání jde přelstít
+app	mysl	Multitasking je přepínání
+app	mysl	Proč nejde přestat scrollovat
